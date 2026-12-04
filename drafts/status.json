@@ -11,7 +11,7 @@
   "last_category": "watches",
   "last_completed": "2026-12-04",
   "last_updated": "2026-11-30T17:47:00Z",
-  "last_worker_run": "2026-12-04 07:30 PST",
+  "last_worker_run": "2026-12-04 13:30 PST",
   "next_category": "cars",
   "phase": "PENDING_DEPLOY",
   "published_date": "2026-12-04",
@@ -655,5 +655,6 @@
   "topic": "Vacheron Constantin Les Cabinotiers Grand Complication Acanthus Leaves unique piece (Dec 3, 2026): Calibre 2755 GC15, 15 complications, 836 parts, double-sided, hand-engraved white gold case, Geneva-calculated astronomy",
   "writer": "Elena Voss",
   "run_note_2026-12-04-0930": "2026-12-04 09:30 PST run: SKIPPED -- article #270 (vacheron-les-cabinotiers-grand-complication-acanthus-leaves, watches, Elena Voss) already published today 2026-12-04 (1 article/day max). No new topic researched. State verified: phase PENDING_DEPLOY, push_pending false, deploy_pending true (Cloudflare token expired, code 9109; deploy NOT re-attempted per standing rule, renewal is Ray manual step); hero_pending false; fetch confirms HEAD cf6afb7 == origin/main tip; article live in stories/ with hero image. Only untracked media-generation receipt JSONs/JPGs in tree (pre-existing). Next run: #271 cars.",
-  "run_note_2026-12-04-1130": "2026-12-04 11:30 PST run: SKIPPED -- article #270 (vacheron-les-cabinotiers-grand-complication-acanthus-leaves, watches, Elena Voss) already published today 2026-12-04 (1 article/day max). No new topic researched. State verified: phase PENDING_DEPLOY, push_pending false, deploy_pending true (Cloudflare token expired, code 9109; deploy NOT re-attempted per standing rule, renewal is Ray manual step); hero_pending false; fetch confirms HEAD 0ba35ff == origin/main tip; article live in stories/ with hero image. Only untracked media-generation receipt JSONs/JPGs in tree (pre-existing). Next run: #271 cars."
+  "run_note_2026-12-04-1130": "2026-12-04 11:30 PST run: SKIPPED -- article #270 (vacheron-les-cabinotiers-grand-complication-acanthus-leaves, watches, Elena Voss) already published today 2026-12-04 (1 article/day max). No new topic researched. State verified: phase PENDING_DEPLOY, push_pending false, deploy_pending true (Cloudflare token expired, code 9109; deploy NOT re-attempted per standing rule, renewal is Ray manual step); hero_pending false; fetch confirms HEAD 0ba35ff == origin/main tip; article live in stories/ with hero image. Only untracked media-generation receipt JSONs/JPGs in tree (pre-existing). Next run: #271 cars.",
+  "run_note_2026-12-04-1330": "2026-12-04 13:30 PST run: SKIPPED -- article #270 (vacheron-les-cabinotiers-grand-complication-acanthus-leaves, watches, Elena Voss) already published today 2026-12-04 (1 article/day max). No new topic researched. State verified: phase PENDING_DEPLOY, push_pending false, deploy_pending true (Cloudflare token expired, code 9109; deploy NOT re-attempted per standing rule, renewal is Ray manual step); ~/.env mtime 2026-03-19 unchanged, token not renewed; hero_pending false; fetch confirms HEAD 91d4e93 == origin/main tip; article live in stories/ with hero image. Only untracked media-generation receipt JSONs/JPGs in tree (pre-existing). Next run: #271 cars."
 }
