@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Throttle Steering, by Software: Rivian's R2 Rally Mode</title>
+<meta name="description" content="Rivian detailed Rally mode for the R2 on November 11, 2026: a software drive mode tuned at the DirtFish rally school that biases torque rearward under light throttle so the driver can steer with the pedal, then shifts it forward on corner exit for traction. No hardware changed. The handling character is a torque map.">
+<meta name="author" content="Marcus Thorne">
+<meta name="article:section" content="cars">
+<meta name="article:tag" content="Rivian, R2, Rally Mode, DirtFish, torque vectoring, drive modes, electric SUV, throttle steering, vehicle dynamics, software-defined vehicle">
+<meta name="article:published_time" content="2026-12-05">
+<style>
+  :root {
+    --bg: #fafaf8; --fg: #1a1a1a; --accent: #5a7a5a;
+    --meta: #777; --border: #e0ddd8; --code-bg: #f5f3ef;
+    --serif: 'Georgia', 'Times New Roman', serif;
+    --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { font-size: 18px; scroll-behavior: smooth; }
+  body {
+    font-family: var(--serif); background: var(--bg); color: var(--fg);
+    line-height: 1.75; max-width: 720px; margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+  }
+  h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 0.5rem; font-family: var(--sans); font-weight: 800; letter-spacing: -0.02em; }
+  .subtitle { font-size: 1.15rem; color: var(--meta); line-height: 1.5; margin-bottom: 1.5rem; font-family: var(--sans); }
+  .meta { font-family: var(--sans); font-size: 0.85rem; color: var(--meta); margin-bottom: 2.5rem; }
+  .hero-image { width: 100%; margin: 0 0 2.5rem 0; }
+  .hero-image img { width: 100%; height: auto; display: block; }
+  .hero-image figcaption { font-size: 0.78rem; color: var(--meta); margin-top: 0.4rem; font-family: var(--sans); }
+  h2 { font-size: 1.35rem; font-family: var(--sans); font-weight: 700; margin: 2.5rem 0 1rem; letter-spacing: -0.01em; }
+  p { margin-bottom: 1.25rem; }
+  blockquote {
+    border-left: 3px solid var(--accent); padding-left: 1.25rem;
+    margin: 1.75rem 0; font-style: italic; color: #444;
+  }
+  .spec-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-family: var(--sans); font-size: 0.88rem; }
+  .spec-table th { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 2px solid var(--fg); font-weight: 700; }
+  .spec-table td { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); }
+  .spec-table tr:last-child td { border-bottom: none; }
+  .sources { font-family: var(--sans); font-size: 0.82rem; color: var(--meta); margin-top: 2.5rem; }
+  .sources li { margin-bottom: 0.4rem; }
+  @media (max-width: 600px) {
+    html { font-size: 16px; }
+    body { padding: 1.25rem 1rem 3rem; }
+  }
+</style>
+</head>
+<body>
+<article>
+<h1>Throttle Steering, by Software: Rivian's R2 Rally Mode</h1>
+<p class="subtitle">Press one button and Rivian's midsize electric SUV changes its mind about how a corner works. Torque moves rearward under light throttle so the pedal steers the car, then shifts forward on exit for traction. Nobody touched a wrench, and the whole transformation is a torque map, a damping table, and a stability control threshold, tuned lap after lap at a rally school in Washington.</p>
+<p class="meta">Marcus Thorne &middot; December 5, 2026 &middot; Cars</p>
+
+<figure class="hero-image">
+<img src="images/hero-rivian-r2-rally-mode-dirtfish.jpg" alt="Editorial macro photograph in warm amber light of a midsize electric SUV sliding through a gravel corner at a rally school, dust catching low evening sun, rear wheels kicking up a plume, pine forest behind" loading="lazy">
+<figcaption>Hero image: editorial illustration created for this article, not a photograph of the actual vehicle. A midsize electric SUV on a gravel rally stage, in warm light.</figcaption>
+</figure>
+
+<p>Rally mode is not a new suspension, a new differential, a new tire, or a new chassis brace. Rivian detailed the mode for the R2 in a company story published November 11, 2026, and the honest summary is almost boring: one press of a button changes how the vehicle drives on loose surfaces. Under light acceleration, torque biases rearward, and when the driver is ready to exit a corner, the balance shifts slightly forward. Stability control relaxes, traction control backs off, damping adapts, and the ride height settles at Standard, which is the whole parts list. Nothing was bolted on, nothing was machined, and that is exactly why it is worth writing about, because a generation ago every item on that list was hardware, and hardware took months to change.</p>
+
+<p>Start with the torque map, because it is the mechanism everything else serves. Rex Gu, a staff dynamics engineer for controls calibration at Rivian, described Rally mode as running its own torque distribution maps, distinct from the maps the R2 uses in its other drive modes. Under light-acceleration pedal inputs, the rearward bias lets the driver throttle steer through a corner, dialing in precise amounts of vehicle rotation with the right foot rather than the steering wheel. Then, on exit, the balance moves slightly forward to maximize available traction. Two sentences, one idea: the car behaves like a rear-drive machine mid-corner and an all-wheel-drive machine at the exit, and the transition is a function of pedal position, not a mechanical device deciding for you.</p>
+
+<p>Gu said the balance came from driving both rear-wheel-drive and all-wheel-drive instructional cars at DirtFish, the rally school in Snoqualmie, Washington, about thirty minutes east of Seattle. "After driving both their RWD and AWD vehicles, we wanted to infuse the character of both into Rally mode," he said in Rivian's story. Read that sentence twice. It is not describing a compromise between two drivetrains. It is describing a synthesis, a mode that borrows the rotation of a rear-drive car and the exit grip of an all-wheel-drive car and switches between them inside a single corner, which no fixed mechanical layout can do. A center differential has one personality, while a torque map can have two, scheduled by pedal input.</p>
+
+<h2>Click, click, click</h2>
+
+<p>Rally mode did not begin with the R2. Rivian said its engineers have been fine-tuning the mode since the R1, and the R2 calibration was the refinement, tested at DirtFish, where 3,000 students a year train, from newly licensed teenage drivers to Formula 1 champions. Ian Duncan Jr., a staff dynamics engineer for ride and handling at Rivian, put the electric advantage plainly: the powertrain's instantaneous low-end torque is useful for pulling out of a corner or initiating a slide. An internal combustion engine has to build revs and boost before it can break traction on demand. An electric motor answers the pedal in milliseconds, which means the slide starts exactly when the driver asks for it, not a half second later when the turbo spools.</p>
+
+<p>That immediacy changed the calibration loop itself. At DirtFish, the team adjusted torque bias, damping, and roll stiffness lap after lap, watching the car react in real time, and every adjustment was a software change. Nate Tennis, DirtFish's chief instructor, described the process in Rivian's story: "It was just click, click, click on some settings and you can make a drastic change and tailor the car's handling to exactly what you want." Tennis is a man who usually swaps hardware to change handling. His surprise is the story. In a conventional rally car, changing roll stiffness means unbolting an anti-roll bar. Changing damping means revalving a shock, and changing torque bias means rebuilding a differential. At DirtFish, Rivian's engineers did all three between laps, from a laptop, and the car came back different.</p>
+
+<p>Think about what that does to development time. A handling characteristic that once required a parts order, a lift, and a test session now requires a parameter change and another lap. Rivian could test ten calibrations in an afternoon where a hardware-bound program tests one. That is not a small efficiency gain. It is a different kind of engineering, closer to tuning a musical instrument than building one, and it is the reason a midsize SUV from a company that did not exist twenty years ago can ship a loose-surface drive mode that feels deliberate rather than decorative.</p>
+
+<h2>Weight transfer, bottled</h2>
+
+<p>DirtFish teaches weight transfer before it teaches throttle. Its instructors run students through four steps: lift, turn, wait, exit. Lift off the accelerator, or brake briefly, and weight shifts forward onto the front wheels, starting a controlled slide before the corner. While the car rotates, smooth throttle or brake inputs hold the line, and the steering wheel becomes a suggestion rather than a command. Patience matters because responses on loose ground arrive slower than on asphalt. Then, once the apex is reached, the driver reapplies power and weight moves back to the rear for traction down the exit. Brenten Kelly, DirtFish's managing director, summed up the school's philosophy in one line: "Getting your driver's license is mostly about learning the laws of the road. Taking a course at DirtFish is about learning the laws of physics."</p>
+
+<p>Rally mode is those four steps, bottled as a torque map. Light throttle mid-corner biases torque rearward, which is the software equivalent of the lift-and-rotate phase, encouraging the rear to step out just enough to point the car. Power on exit shifts the balance forward, which is the weight-transfer-back phase, putting torque where the grip is. Relaxed stability control means the car does not panic and cut power the moment the rear moves, and adaptable damping keeps the tires in contact with a surface that is never flat. None of this replaces the driver's judgment. A mode that invites rotation is also a mode that will let an inexperienced driver rotate further than intended, and Rivian's own framing is careful: the mode is tuned for higher off-road speeds on gravel roads, not for asphalt heroics, and it reduces traction control rather than removing it. The safety net is looser, not gone.</p>
+
+<p>There is a second, quieter lesson in the calibration story. Gu's team drove DirtFish's rear-drive and all-wheel-drive cars before writing the R2's maps, which means the software was tuned against the feel of real mechanical layouts, not against a simulation of them. Simulation has its place, and Rivian is investing heavily in it, acquiring Third Dimension AI in October 2026 to turn recorded road data into controllable 3D driving worlds for autonomy training. But Rally mode was tuned the old way, by driving, feeling, and adjusting, except the adjustments happened in code. That combination, human feel as the target and software as the tool, is the most interesting thing about the mode, and it is a pattern worth watching across the industry as more handling character moves from metal into maps.</p>
+
+<h2>What it is not</h2>
+
+<p>Honesty requires the limits. Rally mode does not make the R2 a rally car. It makes a midsize electric SUV behave more like one on gravel, within the limits of its tires, its ground clearance, and its mass, and no torque map changes any of those. A driver who takes Rally mode onto a forest road on highway tires will learn that lesson quickly, and the lesson will arrive as understeer, not as a warning light. Software can redistribute torque, but it cannot manufacture grip.</p>
+
+<p>Availability is the other limit, and it is a commercial one. Rally mode is available only on select R2 configurations, and on eligible Dual-Motor vehicles it may require a one-time purchase of the Performance Upgrade, delivered as a software update through the owner's Rivian account or mobile app. A drive mode as a purchase is a new kind of option sheet. The hardware is already in the car; the capability is gated by a transaction. Rivian is far from alone in this, and the practice is defensible when the upgrade funds continued development, but it is worth naming plainly: the button exists in every Dual-Motor R2, and whether it does anything depends on what the owner paid for. Enthusiasts should read that as the direction of the industry, not as a quirk of one company.</p>
+
+<p>Context matters too, because Rally mode arrived in the same month Rivian's R2 became the company's best-selling vehicle by volume, overtaking the R1T, R1S, and delivery van in the third quarter of 2026, and on the same day, November 11, MotorTrend named the R2 its 2027 SUV of the Year, chosen from a field of 32 gasoline, hybrid, and electric contenders. The R2 is not a niche product with a novelty mode attached. It is Rivian's volume car, and Rally mode is part of its standard argument that an electric SUV can be a driver's car on surfaces other than asphalt. That is a bigger claim than one drive mode, and Rally mode is one piece of evidence for it, not the whole case.</p>
+
+<h2>The map is the chassis</h2>
+
+<p>Put the pieces together and Rally mode looks like a small announcement about a large shift. Vehicle dynamics used to live in metal: spring rates, anti-roll bars, differential ramps, steering geometry. Those still matter, and nobody at Rivian would claim otherwise, but the character of a car, how it rotates, how it exits, how much it forgives, increasingly lives in software, and software can be tuned lap after lap at a rally school, by engineers with a laptop, while the chief instructor watches a car change its personality between runs.</p>
+
+<p>That is the engineering story here, and it is a hopeful one. A drive mode that teaches weight transfer by doing it, that blends two drivetrain personalities inside one corner, that was tuned by driving real cars on real gravel rather than by simulating them, is a genuinely good use of the software-defined vehicle. It is also a reminder of the bargain: the same mechanism that lets an engineer improve a car overnight lets a manufacturer sell the improvement back to the owner, and the same mode that invites a driver to steer with the throttle will punish a driver who confuses invitation with instruction.</p>
+
+<p>None of that diminishes the achievement. A button that changes what a corner means, tuned by people who teach the laws of physics for a living, in a car that was already Rivian's best seller before the mode was even detailed, is a solid piece of engineering. Press it on gravel, lift, turn, wait, exit, and feel the torque map do the work that a differential used to do. Just remember that the map ends where the tires do.</p>
+
+<table class="spec-table">
+<tr><th>Specification</th><th>Rivian R2 Rally Mode</th></tr>
+<tr><td>Announced</td><td>November 11, 2026, in a Rivian company story</td></tr>
+<tr><td>Function</td><td>Software drive mode for loose surfaces and higher off-road speeds on gravel roads</td></tr>
+<tr><td>Torque strategy</td><td>Own torque distribution maps: rearward bias under light acceleration for throttle steering; balance shifts slightly forward on corner exit for traction</td></tr>
+<tr><td>Stability and traction</td><td>Relaxed stability control settings; reduced traction control</td></tr>
+<tr><td>Suspension</td><td>Adaptable damping; Standard ride height</td></tr>
+<tr><td>Calibration</td><td>Developed since the R1; R2 tuning at DirtFish rally school, Snoqualmie, Washington; torque bias, damping, and roll stiffness adjusted lap after lap in software</td></tr>
+<tr><td>Key engineers</td><td>Rex Gu, staff dynamics engineer, controls calibration; Ian Duncan Jr., staff dynamics engineer, ride and handling</td></tr>
+<tr><td>DirtFish</td><td>3,000 students a year, from newly licensed teenagers to Formula 1 champions; chief instructor Nate Tennis; managing director Brenten Kelly</td></tr>
+<tr><td>Availability</td><td>Select R2 configurations only; eligible Dual-Motor vehicles may require a one-time Performance Upgrade purchase, delivered by software update</td></tr>
+<tr><td>Context</td><td>R2 became Rivian's best-selling vehicle by volume in Q3 2026; MotorTrend 2027 SUV of the Year, announced November 11, 2026, from a field of 32 contenders</td></tr>
+</table>
+
+<p class="sources"><strong>Sources:</strong> Rivian company story, "How Rivian tuned Rally mode for the R2," November 11, 2026, as reported by EV.com, "Rivian Details How It Tuned Rally Mode for the R2"; The EV Report, "Rivian R2 Rally Mode Uses Rear Torque Bias Under Light Acceleration," November 13, 2026; EV Pulse, "Rivian details Rally mode for the R2 electric SUV," November 17, 2026; Motors Magazine 365, "Rivian Rally Mode tested at DirtFish for R2 performance"; RivianTrackr, "Rivian R2 Drive Modes Explained"; EV.com, "Rivian R2 Named MotorTrend's 2027 SUV of the Year" and "Rivian R2 Becomes Best-Selling Model as Automaker Raises Delivery Outlook." All figures are as stated by the cited outlets; no hands-on access to the vehicle is claimed. The DirtFish teaching sequence and the Brenten Kelly quotation are as reported by Motors Magazine 365.</p>
+</article>
+</body>
+</html>
