@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-10",
-  "last_updated": "2026-12-10 03:30 PST",
-  "last_worker_run": "2026-12-10 03:30 PST",
+  "last_updated": "2026-12-10 05:30 PST",
+  "last_worker_run": "2026-12-10 05:30 PST",
   "next_category": "cars",
   "phase": "PENDING_DEPLOY",
   "published_date": "2026-12-10",
@@ -723,5 +723,6 @@
   "run_note_2026-12-09-2130": "2026-12-09 21:30 PST run: SKIPPED - article #275 (blancpain-villeret-carrousel-incline-222isq, watches, Elena Voss) already published today 2026-12-09 (1 article/day max). Phase PENDING_DEPLOY, push_pending false, deploy_pending true (Cloudflare token expired, Ray manual renewal in ~/.env). Em dash count on published file: 0. No new topic researched. Next run: #276 watches.",
   "run_note_2026-12-09-2330": "2026-12-09 23:30 PST run: SKIPPED - article #275 (corvette-z06-gt3r-evo-bosch-ecu-reliability, cars, Marcus Thorne) already published today 2026-12-09 (1 article/day max). Phase PENDING_DEPLOY, push_pending false, deploy_pending true (Cloudflare token expired, Ray manual renewal in ~/.env). No new topic researched. Next run: #276 watches.",
   "run_note_2026-12-10": "2026-12-10 01:27 PST run: PUBLISHED article #276 (horage-superjust-microreg-owner-regulation, watches, Elena Voss). Research: Horage Revolution 3 Superjust unveiled Dec 8 2026, MicroReg owner regulation, K2 micro-rotor, case-contact piezoelectric actuator, +/-10s range, CHF 5,900 pre-order Dec 10-15. Critique first pass 8.43, revised (coupling explained, contradiction fixed, value context), re-score 8.57. Gates: em dash 0, The-starts 0%, rhythm PASS (variance 1459.7, short 11.1%, long 61.7%), slop 0. Hero JPEG 1920x1280 validated. Deploy pending expired Cloudflare token. Next run: #277 cars.",
-  "run_note_2026-12-10-0330": "2026-12-10 03:30 PST run: SKIPPED - article #276 (horage-superjust-microreg-owner-regulation, watches, Elena Voss) already published today 2026-12-10 (1 article/day max). No new topic researched. State verified: phase PENDING_DEPLOY, push_pending false, deploy_pending true, HEAD d71847b = origin/main tip. Deploy still pending invalid Cloudflare token (wrangler code 9109, re-verified 2026-12-10 01:30 run); pending Ray renewing token in ~/.env. Next run: #277 cars."
+  "run_note_2026-12-10-0330": "2026-12-10 03:30 PST run: SKIPPED - article #276 (horage-superjust-microreg-owner-regulation, watches, Elena Voss) already published today 2026-12-10 (1 article/day max). No new topic researched. State verified: phase PENDING_DEPLOY, push_pending false, deploy_pending true, HEAD d71847b = origin/main tip. Deploy still pending invalid Cloudflare token (wrangler code 9109, re-verified 2026-12-10 01:30 run); pending Ray renewing token in ~/.env. Next run: #277 cars.",
+  "run_note_2026-12-10-0530": "2026-12-10 05:30 PST run: SKIPPED - article #276 (horage-superjust-microreg-owner-regulation, watches, Elena Voss) already published today 2026-12-10 (1 article/day max). No new topic researched. State verified: phase PENDING_DEPLOY, push_pending false, deploy_pending true (Cloudflare token invalid, wrangler 9109, per 01:30/03:30 runs), HEAD 030eb6a == origin/main. Next run: #277 cars."
 }
