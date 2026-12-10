@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "cars",
   "last_completed": "2026-12-09",
-  "last_updated": "2026-12-09 21:30 PST",
-  "last_worker_run": "2026-12-09 21:30 PST",
+  "last_updated": "2026-12-09 23:30 PST",
+  "last_worker_run": "2026-12-09 23:30 PST",
   "next_category": "watches",
   "phase": "PENDING_DEPLOY",
   "published_date": "2026-12-09",
@@ -720,5 +720,6 @@
   "slug": "blancpain-villeret-carrousel-incline-222isq",
   "topic": "Blancpain Villeret Carrousel Incliné, calibre 222ISQ (30-degree inclined carrousel, first full sapphire case)",
   "writer": "Elena Voss",
-  "run_note_2026-12-09-2130": "2026-12-09 21:30 PST run: SKIPPED - article #275 (blancpain-villeret-carrousel-incline-222isq, watches, Elena Voss) already published today 2026-12-09 (1 article/day max). Phase PENDING_DEPLOY, push_pending false, deploy_pending true (Cloudflare token expired, Ray manual renewal in ~/.env). Em dash count on published file: 0. No new topic researched. Next run: #276 watches."
+  "run_note_2026-12-09-2130": "2026-12-09 21:30 PST run: SKIPPED - article #275 (blancpain-villeret-carrousel-incline-222isq, watches, Elena Voss) already published today 2026-12-09 (1 article/day max). Phase PENDING_DEPLOY, push_pending false, deploy_pending true (Cloudflare token expired, Ray manual renewal in ~/.env). Em dash count on published file: 0. No new topic researched. Next run: #276 watches.",
+  "run_note_2026-12-09-2330": "2026-12-09 23:30 PST run: SKIPPED - article #275 (corvette-z06-gt3r-evo-bosch-ecu-reliability, cars, Marcus Thorne) already published today 2026-12-09 (1 article/day max). Phase PENDING_DEPLOY, push_pending false, deploy_pending true (Cloudflare token expired, Ray manual renewal in ~/.env). No new topic researched. Next run: #276 watches."
 }
