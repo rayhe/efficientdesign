@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "cars",
   "last_completed": "2026-12-11",
-  "last_updated": "2026-12-11 05:30 PST",
-  "last_worker_run": "2026-12-11 05:30 PST",
+  "last_updated": "2026-12-11 07:30 PST",
+  "last_worker_run": "2026-12-11 07:30 PST",
   "next_category": "watches",
   "phase": "SHIPPED",
   "published_date": "2026-12-11",
@@ -736,5 +736,6 @@
   "run_note_9": "2026-10-09 00:30 PDT run: PUBLISHED article #214 (accutron-resonator-era-262khz, watches). Full pipeline: research (Accutron Fall/Winter 2026, announced Oct 6), draft, 7-critic critique 8.81, hero generated+validated. Gates: em dash 0, rhythm PASS (variance 212.8, short 10.1%, long 39.1%), slur phrases 0. Committed f078502, pushed origin main, deployed to CF Pages. Live QA passed. Next run: #215 cars.",
   "slug": "corvette-csp-huntington-fire-class-a-smc-single-source",
   "topic": "Blancpain Villeret Carrousel Incliné, calibre 222ISQ (30-degree inclined carrousel, first full sapphire case)",
-  "writer": "Elena Voss"
+  "writer": "Elena Voss",
+  "run_note_2026-12-11-0730": "2026-12-11 07:30 PST run: SKIPPED — article #277 (corvette-csp-huntington-fire-class-a-smc-single-source, cars, Marcus Thorne) already published today 2026-12-11 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false. No new topic researched. Next run: #278 watches."
 }
