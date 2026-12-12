@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-12",
-  "last_updated": "2026-12-12 07:30 PST",
-  "last_worker_run": "2026-12-12 07:30 PST",
+  "last_updated": "2026-12-12 09:30 PST",
+  "last_worker_run": "2026-12-12 09:30 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-12",
@@ -749,5 +749,6 @@
   "slug": "greubel-forsey-nano-foudroyante-titanium-nanojoules",
   "topic": "Greubel Forsey Nano Foudroyante Titanium, 16 nanojoules per jump",
   "writer": "Elena Voss",
-  "run_note_2026-12-12-0730": "2026-12-12 07:30 PST run: SKIPPED -- article #278 (watches, Elena Voss) already published today 2026-12-12 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #279 cars."
+  "run_note_2026-12-12-0730": "2026-12-12 07:30 PST run: SKIPPED -- article #278 (watches, Elena Voss) already published today 2026-12-12 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #279 cars.",
+  "run_note_2026-12-12-0930": "2026-12-12 09:30 PST run: SKIPPED -- article #278 (Greubel Forsey Nano Foudroyante Titanium, watches, Elena Voss) already published today 2026-12-12 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false, HEAD 50841f9 == origin/main tip. No new topic researched. Next run: #279 cars."
 }
