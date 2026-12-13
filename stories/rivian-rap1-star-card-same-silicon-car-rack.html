@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Chip That Grades Its Own Homework - Efficient Design</title>
+  <meta name="description" content="Rivian put its RAP1 autonomy processor into volume manufacturing, then put the same silicon on a server card for replay testing. Same chip in the car and the rack changes what simulation can prove.">
+  <meta property="og:title" content="The Chip That Grades Its Own Homework: Rivian's RAP1 and STAR Card">
+  <meta property="og:description" content="Point to Point and the D2 got the headlines on December 9, 2026. Quieter and more interesting: RAP1 entered volume manufacturing, and a STAR inference card puts identical silicon in the test rack.">
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:image" content="https://efficientdesign.net/stories/images/hero-rivian-rap1-star-silicon.jpg">
+  <meta property="og:url" content="https://efficientdesign.net/stories/rivian-rap1-star-card-same-silicon-car-rack.html">
+  <link rel="canonical" href="https://efficientdesign.net/stories/rivian-rap1-star-card-same-silicon-car-rack.html">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <script>
+    (function(){var t=localStorage.getItem('theme');
+    if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))
+    document.documentElement.classList.add('dark');})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Chip That Grades Its Own Homework: Rivian's RAP1 and STAR Card",
+  "description": "Rivian put its RAP1 autonomy processor into volume manufacturing, then put the same silicon on a server card for replay testing. Same chip in the car and the rack changes what simulation can prove.",
+  "author": {"@type": "Person", "name": "Marcus Thorne"},
+  "publisher": {"@type": "Organization", "name": "Efficient Design", "url": "https://efficientdesign.net"},
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "url": "https://efficientdesign.net/stories/rivian-rap1-star-card-same-silicon-car-rack.html",
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://efficientdesign.net/stories/rivian-rap1-star-card-same-silicon-car-rack.html"},
+  "isAccessibleForFree": true,
+  "inLanguage": "en-US",
+  "image": {"@type": "ImageObject", "url": "https://efficientdesign.net/stories/images/hero-rivian-rap1-star-silicon.jpg"},
+  "articleSection": "Cars"
+}
+  </script>
+</head>
+<body>
+<article class="story">
+<header>
+  <p class="kicker">Cars / Autonomy Hardware</p>
+  <h1>The Chip That Grades Its Own Homework</h1>
+  <p class="deck">Rivian used its December 9, 2026 Autonomy and AI Day in Palo Alto to show a driverless rideshare vehicle and start rolling out supervised Point to Point driving. Buried under both announcements sat a stranger, better idea. Put the identical autonomy chip in the car and in the test rack, then replay the road through both.</p>
+  <p class="byline">By Marcus Thorne &middot; <time datetime="2026-12-13">December 13, 2026</time></p>
+</header>
+
+<figure class="hero">
+  <img src="images/hero-rivian-rap1-star-silicon.jpg" alt="Editorial macro photograph in warm amber light of a custom automotive AI processor board beside a lidar sensor integrated into a grey electric SUV roof header on an engineering bench" width="1920" height="1280">
+  <figcaption>RAP1 now has two jobs, one in the vehicle and one grading recorded drives in the rack, and that duplication is the point.</figcaption>
+</figure>
+
+<p>Headlines went to D2, as headlines should, because a pre-production driverless rideshare vehicle based on the R2, planned to launch exclusively on Uber in 2028 with San Francisco and Miami among the first cities in a 25-city deployment, photographs better than a PCIe card. Point to Point matters sooner, because supervised navigation through intersections, traffic lights, and turns starts reaching a select Early Access group of Autonomy+ subscribers in model year 2025 and newer R1 and R2 vehicles within days, with wider availability expected in mid-2027. Both are promises at different distances, whereas silicon in volume manufacturing is not a promise at all. Rivian said RAP1, its Rivian Autonomy Processor, has begun volume manufacturing and integration into test and employee vehicles ahead of wider customer deployment in 2027, and that sentence carries more engineering weight than either vehicle announcement, because tape-outs are easy to applaud and production ramps are where custom chips go to be humbled.</p>
+
+<p>Custom silicon is a bet most automakers refuse, for good reasons. Design teams, masks, validation, compiler work, safety certification, and a supply chain that cannot simply switch vendors when a wafer lot goes sideways all cost money before a single customer benefits. Buying Nvidia or Qualcomm hardware converts that fixed cost into a purchase order. Rivian chose the harder road, revealed RAP1 at its first Autonomy and AI Day on December 11, 2025, and spent the intervening year getting from reveal to volume manufacturing. Whether that bet pays depends less on peak arithmetic than on what owning the chip lets Rivian do everywhere else. December 9 supplied an answer in the form of a rack card. STAR.</p>
+
+<h2>Same silicon, two addresses</h2>
+
+<p>STAR expands to Simulated Testing with Augmented Replay, an inference card powered by RAP1 that Rivian positions between fleet data and its simulation infrastructure. Rivian's own phrasing deserves attention: using RAP1 both in vehicle and on rack creates a 1:1 testing and validation environment. Strip away the marketing varnish and a real technical claim remains. Replay a recorded drive through the same processor, running the same compiled model, with the same quantization, memory behavior, and operator scheduling as the car, and a whole category of "worked in simulation" excuses dies on contact.</p>
+
+<p>Simulation gaps usually hide in translation layers, starting when a model trained in floating point gets quantized to INT8 for the car, compiled by a vendor toolchain into kernels nobody on the autonomy team wrote, then scheduled across accelerators with memory bandwidth limits that a data center GPU never notices. Each translation can shift outputs slightly, and slight shifts near a decision boundary are exactly where driving gets interesting. Was that late brake a perception failure, a quantization artifact, or a kernel that rounded differently under load? With different hardware in the rack, answering takes archaeology. With identical silicon, replay either reproduces the car's behavior or it does not, and both outcomes teach you something clean.</p>
+
+<p>Determinism is the unglamorous prize here, since automotive safety work lives on reproducibility, on being able to take a field incident, feed the recorded sensor stream back through the stack, watch the failure recur, change one variable, and watch it vanish. Hardware-in-the-loop testing has chased that goal for decades with benches full of production ECUs. Rivian is applying the same instinct to a neural network, which is harder, because networks are sensitive to numeric detail in ways a brake controller is not. A STAR card is, in effect, a bench ECU for a Large Driving Model. I find that more convincing than any TOPS figure on a slide.</p>
+
+<p>Scale cuts both ways, though, because rack cards built from automotive silicon will never match a modern data center accelerator at raw training throughput, and Rivian does not claim otherwise, since STAR is an inference and replay tool rather than a training cluster. Training still happens elsewhere, on hardware optimized for it. What STAR buys is fidelity at the validation step, purchased with throughput Rivian presumably judged adequate for replaying selected scenarios rather than every mile the fleet drives. Selection is doing heavy lifting in that sentence, and it connects directly to how Rivian harvests data.</p>
+
+<h2>Selective memory, industrial scale</h2>
+
+<p>Fleet uploads sound simple until storage and bandwidth enter the room. Rivian says its vehicles upload millions of driving sequences every day, that its Autonomy Data Recorder is highly selective, capturing edge cases and sampling routine scenarios, and that high-value scenario uploads have tripled year over year. Compared with a year ago, the latest Large Driving Model trained on nine times more sequences with four times the parameters, while simulations increased seventeenfold. Those multipliers are company figures without published baselines, so treat them as direction rather than measurement. Direction still matters, because a selective recorder is an editorial judgment executed in firmware: somebody, or some heuristic, decides which moments deserve to become training data and which get discarded at the curb.</p>
+
+<p>Edge cases are where autonomy programs live or die, and also where selection bias creeps in wearing a lab coat. Record mostly the weird stuff and a model may get superb at construction zones while quietly drifting on ordinary four-way stops, which is why Rivian mentions sampling routine driving alongside edge capture. Balance between the two is unpublished, and so is the false-negative rate, the interesting moment the recorder judged boring and threw away. Nobody outside Rivian can audit those choices from a press release, and any honest account has to leave that door open. What can be said is structural: selective capture plus same-silicon replay plus seventeenfold simulation is a coherent loop, each stage feeding the next, and coherence is rarer in autonomy announcements than it should be.</p>
+
+<p>Closed-loop simulation is the other half of the loop, helped by Rivian's acquisition of Third Dimension, described as a startup working on high-fidelity closed-loop simulation. Open-loop replay asks what the model would have done at each recorded instant. Closed-loop asks what happens next, when the model's choice changes the scene, other road users react, and small errors compound or cancel over thirty seconds instead of one frame. Rules-based scenario models struggle exactly there, in dynamic interaction, as Rivian itself notes. Pairing closed-loop simulation with identical inference hardware attacks both halves of the validation problem at once: plausible futures, computed the way the car computes them.</p>
+
+<h2>Reading the spec sheet like an engineer</h2>
+
+<p>RAP1 is a custom 5-nanometer processor integrating processing and memory on a single multi-chip module, powering the third-generation Autonomy Compute Module, ACM3. Rivian rates ACM3 at 1,600 sparse INT8 TOPS and 5 billion pixels per second, with a low-latency interconnect called RivLink allowing chips to be connected to multiply processing power. December's update adds two figures: performance four times faster than Rivian's second-generation compute hardware, with 75 percent more headroom for new features. Every one of those numbers needs a footnote before it means anything.</p>
+
+<p>Sparse is the footnote that matters most. Sparse TOPS assume a fraction of weights or activations are zero and can be skipped, so headline throughput depends on how much sparsity a real model actually achieves after pruning and quantization. Dense throughput, the number a model with no exploitable zeros would see, goes unpublished. Comparing 1,600 sparse TOPS against a competitor's dense figure is comparing a downhill speed against a flat-ground one. Rivian is hardly alone in quoting sparse numbers, the whole industry does it, but a reader who cares about engineering should mentally discount the headline until dense figures, memory bandwidth, and sustained power appear. None has.</p>
+
+<p>Pixel throughput invites arithmetic, so do some. Five billion pixels per second, divided by a hypothetical 30 frames per second, allows roughly 167 million pixels per frame across every camera combined. That is a large budget, comfortably beyond what a ring of automotive cameras produces at typical resolutions, which suggests pixel rate is unlikely to be the binding constraint. Memory bandwidth and latency usually bind first in transformer-heavy stacks, because attention mechanisms move data as enthusiastically as they compute on it. Rivian publishes neither figure for ACM3 in its releases. Absence is not evidence of weakness. Absence is evidence that the public spec sheet is a marketing document, and should be read as one.</p>
+
+<p>Headroom deserves the same skepticism, applied gently. Seventy-five percent more headroom than what baseline, measured how, at what power and temperature? A chip with generous thermal margin in a Palo Alto December may behave differently in a Phoenix August, parked, heat-soaked, then asked to drive. Automotive silicon lives in a brutal thermal envelope compared with a phone or a server, and sustained performance under heat is where spec sheets go quiet. Rivian claims Automotive Safety Integrity Level compliance for the architecture, which addresses failure behavior rather than speed. Both matter. Only one fits on a slide.</p>
+
+<h2>Lidar as teacher, not crutch</h2>
+
+<p>Sensor strategy may be the most intellectually honest part of the whole announcement. Point to Point runs on cameras and 360-degree radar, fused in an end-to-end network trained from camera pixels and radar returns to human-driven trajectories, and Rivian states plainly that lidar is not required for it. Meanwhile lidar has been deployed into test and employee vehicles ahead of wider customer deployment in 2027, where those vehicles will form what Rivian calls one of the largest 3D ground-truth fleets in the world, improving performance for every model year 2025 and newer Rivian, including cars without lidar.</p>
+
+<p>Read that again, slowly. Lidar's first job is teaching. A lidar-equipped car measures the world in three dimensions with a precision cameras infer and radar approximates, generating labeled truth against which camera-and-radar models can be trained and graded. Knowledge distills from the expensive sensor into the cheap ones. Cars that never get lidar still benefit from lessons lidar taught, which turns a per-vehicle hardware cost into a fleet-wide training asset. Plenty of programs bolt lidar on and call the redundancy safety. Using it as a schoolmaster for the rest of the fleet is a subtler and, to my eye, smarter allocation.</p>
+
+<p>Redundancy still counts, especially as supervision fades. Eyes-off and driverless operation need sensing that fails differently from cameras, because a system that cannot detect its own blindness cannot safely hand control to nobody. D2 shows where that leads physically: lidar integrated into the roof header rather than bolted on top in the familiar robotaxi pod, a packaging choice that protects aerodynamics, looks, and probably sensor cleaning and calibration stability, at the cost of a more constrained field of view than a roof pod enjoys. Integration is a trade, not a free win. Rivian has not published lidar range, resolution, supplier, or field of view, so judging the trade from outside is guesswork, and I would rather name the unknowns than decorate them.</p>
+
+<h2>D2 is a turnover machine</h2>
+
+<p>Vehicle design for rideshare is operations design wearing body panels. D2 removes gloveboxes, front map pockets, and rear door pockets, places a fixed-armrest console that keeps belongings visible, adds cameras that check for forgotten items after every trip, fits removable cup holders that lift out for cleaning, and closes all four doors automatically if a rider leaves one open, while keeping door opening deliberately manual. Translucent quarter-glass screens show the Uber logo and rider initials. Lightbars glow in full RGB. Each detail answers a fleet operator's question about turnaround time, cleaning labor, lost property, or pickup confusion, and none of them would survive a normal product-planning meeting for a car sold to owners, which is precisely why purpose-built matters.</p>
+
+<p>Commercial structure matches the hardware, up to a point. Achieving a second partnership milestone unlocked further Uber investment, following supervised Point to Point testing in select metropolitan areas. Milestones tied to demonstrated capability are healthier than milestones tied to press releases, though the bar for each milestone is not public in Rivian's release. A 2028 launch across 25 cities remains a plan, subject to regulation that varies by city and state, and Rivian's own forward-looking statements section says as much in the usual legal dialect. Plans are not deployments. Ask anyone who has waited for a robotaxi timeline to hold.</p>
+
+<h2>What would convince a skeptic</h2>
+
+<p>Evidence, in specific forms. Published dense TOPS and memory bandwidth for ACM3, sustained power draw at temperature, and end-to-end latency from photon to steering command would let outsiders compare RAP1 against merchant silicon honestly. Safety data would matter more: disengagement rates with definitions attached, intervention rates per thousand miles in Point to Point's Early Access fleet, and how those rates move as the model scales. Rivian publishes none of that yet. Early Access rollouts generate exactly this data, and a company confident in its loop should eventually show its work, the way aviation learned to.</p>
+
+<p>Limitations, plainly stated. Nobody here has driven Point to Point, ridden in D2, or benchmarked RAP1. Figures come from Rivian's December 9, 2026 and December 11, 2025 releases, with D2 context corroborated by Electrek and MotorTrend coverage of the same event, and company multipliers arrive without baselines. Timelines for customer RAP1 deployment in 2027 and D2 service in 2028 are forward-looking statements, not facts. Judgment calls in this piece, especially that same-silicon replay and lidar-as-teacher are the strongest ideas on display, are mine and could age badly if execution stumbles.</p>
+
+<p>Execution is the whole question now. Custom silicon punishes distraction, because a chip program demands compiler teams, validation teams, and supply-chain attention every year, not just at launch. Rivian has stacked a driving model, a selective data recorder, closed-loop simulation, a ground-truth lidar fleet, a rideshare vehicle, and now a rack card on top of one processor family, and each layer makes the others more valuable if the center holds. That is either vertical integration compounding or complexity compounding, and from outside, early on, the two look identical. Volume manufacturing is the first hard proof that the center can hold. The STAR card is the tell that Rivian understands what owning the center is actually for: not winning a TOPS contest, but knowing, reproducibly, what your car will do before it does it.</p>
+
+<h2>Rivian RAP1, STAR, and D2: key figures</h2>
+<table class="specs">
+  <tr><th>Announcement</th><td>Rivian Autonomy and AI Day, Palo Alto, December 9, 2026: Point to Point rollout begins for select Early Access Autonomy+ subscribers, D2 driverless rideshare vehicle revealed, RAP1 in volume manufacturing, STAR inference card introduced</td></tr>
+  <tr><th>RAP1 / ACM3</th><td>Custom 5nm processor, processing and memory on a single multi-chip module, RivLink interconnect; ACM3 rated 1,600 sparse INT8 TOPS and 5 billion pixels per second; four times faster than second-generation compute with 75 percent more headroom, per Rivian; dense TOPS, memory bandwidth, and power unpublished</td></tr>
+  <tr><th>STAR card</th><td>Simulated Testing with Augmented Replay inference card powered by RAP1, placing identical silicon in the test rack for 1:1 replay validation between fleet data and simulation infrastructure</td></tr>
+  <tr><th>Driving model</th><td>Large Driving Model, end-to-end network trained from camera pixels and radar returns to human trajectories; nine times more training sequences, four times the parameters, seventeen times more simulations year over year, per Rivian, baselines unpublished</td></tr>
+  <tr><th>Sensors</th><td>High-resolution cameras plus 360-degree radar for Point to Point, lidar not required; lidar in test and employee vehicles ahead of wider 2027 deployment, forming a 3D ground-truth fleet to improve non-lidar cars; D2 integrates lidar into the roof header</td></tr>
+  <tr><th>D2</th><td>Pre-production driverless rideshare vehicle based on R2, planned exclusively on Uber from 2028, San Francisco and Miami among first cities in a 25-city deployment; self-closing doors, no gloveboxes or door pockets, quarter-glass rider displays, post-trip cabin checks</td></tr>
+  <tr><th>Unknowns</th><td>Dense TOPS, memory bandwidth, sustained power and thermal behavior, lidar supplier and specifications, disengagement and intervention rates, milestone criteria, regulatory approvals for 2028 service</td></tr>
+</table>
+
+<p class="sources"><strong>Sources:</strong> Rivian, "Rivian Advances Autonomy+ with Point to Point, Reveals Driverless Rideshare Vehicle, Enhanced Rivian Intelligence and Expanded Hardware Capabilities at 2026 Autonomy and AI Day," December 9, 2026; Rivian, "Rivian Unveils Custom Silicon, Next-Gen Autonomy Platform, and Deep AI Integration at Inaugural Autonomy and AI Day," December 11, 2025; Electrek, "Rivian unveils D2, its lidar-equipped Uber set to debut in 2028," December 9, 2026; MotorTrend, "Watch Out, Waymo: The Rivian D2 Is Coming as a Self-Driving Uber," December 2026; Fortune interview with RJ Scaringe on RAP1 development, December 12, 2026.</p>
+</article>
+</body>
+</html>
