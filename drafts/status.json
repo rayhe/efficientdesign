@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-14",
-  "last_updated": "2026-12-14 07:30 PST",
-  "last_worker_run": "2026-12-14 07:30 PST",
+  "last_updated": "2026-12-14 09:30 PST",
+  "last_worker_run": "2026-12-14 09:30 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-14",
@@ -763,6 +763,8 @@
   "run_note_2026-12-14": "2026-12-14 01:30 PST run: PUBLISHED article #280 (richard-mille-rm63-dizzy-hands-memory-wheel, watches, Elena Voss). RM 63-01 Dizzy Hands revival Dec 2026, 50+50 titanium/red gold Carbon TPT B.4, disc 15min CCW vs hour hand 27.3min CW, coaxial memory wheel, five-column wheel + hammer reset, CRMA3. Original relative-motion arithmetic. 7-critic 8.79. Gates: em dash 0, The-starts ~0%, rhythm PASS (variance 1976.9, short 11.8%, long 44.1%), slop 0. Hero JPEG 1920x1280 visually verified. Price conflict flagged (on request vs reported CHF 155k/190k). Next run: #281 cars.",
   "run_note_2026-12-14-0330": "2026-12-14 03:30 PST run: SKIPPED — article #280 (richard-mille-rm63-dizzy-hands-memory-wheel, watches, Elena Voss) already published today 2026-12-14 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #281 cars.",
   "run_note_2026-12-14-0530": "2026-12-14 05:30 PST run: SKIPPED -- article #280 (richard-mille-rm63-dizzy-hands-memory-wheel, watches, Elena Voss) already published today 2026-12-14 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false, HEAD 04b54b5. No new topic researched. Next run: #281 cars.",
+  "run_note_2026-12-14-0730": "2026-12-14 07:30 PST run: SKIPPED -- article #280 (richard-mille-rm63-dizzy-hands-memory-wheel, watches, Elena Voss) already published today 2026-12-14 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #281 cars.",
+  "run_note_2026-12-14-0930": "2026-12-14 09:30 PST run: SKIPPED -- article #280 (richard-mille-rm63-dizzy-hands-memory-wheel, watches, Elena Voss) already published today 2026-12-14 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD be17396 == origin/main tip. No new topic researched. Next run: #281 cars.",
   "run_note_22:30": "2026-10-09 22:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_3": "2026-10-09 12:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_5": "2026-10-09 08:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
@@ -772,6 +774,5 @@
   "run_note_9": "2026-10-09 00:30 PDT run: PUBLISHED article #214 (accutron-resonator-era-262khz, watches). Full pipeline: research (Accutron Fall/Winter 2026, announced Oct 6), draft, 7-critic critique 8.81, hero generated+validated. Gates: em dash 0, rhythm PASS (variance 212.8, short 10.1%, long 39.1%), slur phrases 0. Committed f078502, pushed origin main, deployed to CF Pages. Live QA passed. Next run: #215 cars.",
   "slug": "richard-mille-rm63-dizzy-hands-memory-wheel",
   "topic": "Richard Mille RM 63-01 Dizzy Hands revival, coaxial mechanical memory, column-wheel state machine, Carbon TPT B.4",
-  "writer": "Elena Voss",
-  "run_note_2026-12-14-0730": "2026-12-14 07:30 PST run: SKIPPED -- article #280 (richard-mille-rm63-dizzy-hands-memory-wheel, watches, Elena Voss) already published today 2026-12-14 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #281 cars."
+  "writer": "Elena Voss"
 }
