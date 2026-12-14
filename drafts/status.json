@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "cars",
   "last_completed": "2026-12-13",
-  "last_updated": "2026-12-13 17:30 PST",
-  "last_worker_run": "2026-12-13 17:30 PST",
+  "last_updated": "2026-12-13 19:30 PST",
+  "last_worker_run": "2026-12-13 19:30 PST",
   "next_category": "watches",
   "phase": "SHIPPED",
   "published_date": "2026-12-13",
@@ -766,5 +766,6 @@
   "topic": "Rivian RAP1 volume manufacturing and STAR same-silicon replay card, lidar ground-truth fleet, D2",
   "writer": "Marcus Thorne",
   "run_note_2026-12-13-1530": "2026-12-13 15:30 PST run: SKIPPED -- article #279 (rivian-rap1-star-card-same-silicon-car-rack, cars, Marcus Thorne) already published today 2026-12-13 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD c4d7fba == origin/main tip. No new topic researched. Next run: #280 watches.",
-  "run_note_2026-12-13-1730": "2026-12-13 17:30 PST run: SKIPPED -- article #279 (rivian-rap1-star-card-same-silicon-car-rack, cars, Marcus Thorne) already published today 2026-12-13 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD d427085 == origin/main tip. No new topic researched. Next run: #280 watches."
+  "run_note_2026-12-13-1730": "2026-12-13 17:30 PST run: SKIPPED -- article #279 (rivian-rap1-star-card-same-silicon-car-rack, cars, Marcus Thorne) already published today 2026-12-13 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD d427085 == origin/main tip. No new topic researched. Next run: #280 watches.",
+  "run_note_2026-12-13-1930": "2026-12-13 19:30 PST run: SKIPPED -- article #279 (rivian-rap1-star-card-same-silicon-car-rack, cars, Marcus Thorne) already published today 2026-12-13 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 2bbae04 == origin/main tip. No new topic researched. Next run: #280 watches."
 }
