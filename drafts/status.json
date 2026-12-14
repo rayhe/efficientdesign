@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-14",
-  "last_updated": "2026-12-14 13:30 PST",
-  "last_worker_run": "2026-12-14 13:30 PST",
+  "last_updated": "2026-12-14 15:30 PST",
+  "last_worker_run": "2026-12-14 15:30 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-14",
@@ -776,5 +776,6 @@
   "run_note_9": "2026-10-09 00:30 PDT run: PUBLISHED article #214 (accutron-resonator-era-262khz, watches). Full pipeline: research (Accutron Fall/Winter 2026, announced Oct 6), draft, 7-critic critique 8.81, hero generated+validated. Gates: em dash 0, rhythm PASS (variance 212.8, short 10.1%, long 39.1%), slur phrases 0. Committed f078502, pushed origin main, deployed to CF Pages. Live QA passed. Next run: #215 cars.",
   "slug": "richard-mille-rm63-dizzy-hands-memory-wheel",
   "topic": "Richard Mille RM 63-01 Dizzy Hands revival, coaxial mechanical memory, column-wheel state machine, Carbon TPT B.4",
-  "writer": "Elena Voss"
+  "writer": "Elena Voss",
+  "run_note_2026-12-14-1530": "2026-12-14 15:30 PST run: SKIPPED -- article #280 (richard-mille-rm63-dizzy-hands-memory-wheel, watches, Elena Voss) already published today 2026-12-14 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD e4911e5 == origin/main tip. No new topic researched. Next run: #281 cars."
 }
