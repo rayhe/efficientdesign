@@ -777,5 +777,6 @@
   "slug": "richard-mille-rm63-dizzy-hands-memory-wheel",
   "topic": "Richard Mille RM 63-01 Dizzy Hands revival, coaxial mechanical memory, column-wheel state machine, Carbon TPT B.4",
   "writer": "Elena Voss",
-  "run_note_2026-12-14-1530": "2026-12-14 15:30 PST run: SKIPPED -- article #280 (richard-mille-rm63-dizzy-hands-memory-wheel, watches, Elena Voss) already published today 2026-12-14 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD e4911e5 == origin/main tip. No new topic researched. Next run: #281 cars."
+  "run_note_2026-12-14-1530": "2026-12-14 15:30 PST run: SKIPPED -- article #280 (richard-mille-rm63-dizzy-hands-memory-wheel, watches, Elena Voss) already published today 2026-12-14 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD e4911e5 == origin/main tip. No new topic researched. Next run: #281 cars.",
+  "run_note_2026-12-14-1730": "2026-12-14 17:30 PST run: SKIPPED -- article #280 (richard-mille-rm63-dizzy-hands-memory-wheel, watches, Elena Voss) already published today 2026-12-14 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD a405931 == origin/main tip before this note; published story file present in stories/. No new topic researched. Next run: #281 cars."
 }
