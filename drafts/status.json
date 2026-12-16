@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-16",
-  "last_updated": "2026-12-16 03:30 PST",
-  "last_worker_run": "2026-12-16 03:30 PST",
+  "last_updated": "2026-12-16 05:30 PST",
+  "last_worker_run": "2026-12-16 05:30 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-16",
@@ -795,5 +795,6 @@
   "topic": "Swindon Powertrain S24R 11,000 rpm air-cooled flat-six, 24-valve M64, A356 castings, titanium internals, horizontal fan",
   "writer": "Marcus Thorne",
   "run_note_2026-12-16": "2026-12-16 01:30 PST run: PUBLISHED article #282 (airain-type20-70ans-horizon-blue-flyback, watches, Elena Voss). Full pipeline: research (Airain Type 20 70 ANS ref 421.702 completed Dec 15 2026, Horizon Blue, AM2 column-wheel flyback 63h, first batch sold out, Dec 21 pre-order; Type 20 spec history; Hanhart AMT5100 M sibling; Breguet Type XX 2067), draft, 7-critic critique round1 8.26 -> revisions -> round2 avg 8.59 (TA 8.7/ED 8.4/Orig 8.4/Voice 8.7/RV 8.7/Rhythm 8.6/Struct 8.6), hero generated+validated JPEG 1920x1280 (first gen rejected for invented dial branding). Gates: em dash 0, The-starts 0%, rhythm PASS variance 1247.5 short 12.5% long 49.1%, slop 0. Next run: #283 cars.",
-  "run_note_2026-12-16-0330": "2026-12-16 03:30 PST run: SKIPPED -- article #282 (airain-type20-70ans-horizon-blue-flyback, watches, Elena Voss) already published today 2026-12-16 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 69fbea7 == origin/main tip after fetch. No new topic researched. Next run: #283 cars."
+  "run_note_2026-12-16-0330": "2026-12-16 03:30 PST run: SKIPPED -- article #282 (airain-type20-70ans-horizon-blue-flyback, watches, Elena Voss) already published today 2026-12-16 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 69fbea7 == origin/main tip after fetch. No new topic researched. Next run: #283 cars.",
+  "run_note_2026-12-16-0530": "2026-12-16 05:30 PST run: SKIPPED -- article #282 (airain-type20-70ans-horizon-blue-flyback, watches, Elena Voss) already published today 2026-12-16 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 351003f == origin/main tip after fetch. No new topic researched. Next run: #283 cars."
 }
