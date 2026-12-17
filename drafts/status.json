@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "cars",
   "last_completed": "2026-12-17",
-  "last_updated": "2026-12-17 03:30 PST",
-  "last_worker_run": "2026-12-17 03:30 PST",
+  "last_updated": "2026-12-17 05:30 PST",
+  "last_worker_run": "2026-12-17 05:30 PST",
   "next_category": "watches",
   "phase": "SHIPPED",
   "published_date": "2026-12-17",
@@ -804,5 +804,6 @@
   "slug": "gac-quark-amorphous-alloy-3800-layers-motor",
   "title": "Eleven Thousand, Air-Cooled",
   "topic": "Swindon Powertrain S24R 11,000 rpm air-cooled flat-six, 24-valve M64, A356 castings, titanium internals, horizontal fan",
-  "writer": "Marcus Thorne"
+  "writer": "Marcus Thorne",
+  "run_note_2026-12-17-0530": "2026-12-17 05:30 PST run: SKIPPED -- article #283 (gac-quark-amorphous-alloy-3800-layers-motor, cars, Marcus Thorne) already published today 2026-12-17 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #284 watches."
 }
