@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-18",
-  "last_updated": "2026-12-18 01:32 PST",
-  "last_worker_run": "2026-12-18 01:32 PST",
+  "last_updated": "2026-12-18 03:30 PST",
+  "last_worker_run": "2026-12-18 03:30 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-18",
@@ -804,6 +804,8 @@
   "run_note_2026-12-17-1930": "2026-12-17 19:25 PST run: SKIPPED -- article #283 (gac-quark-amorphous-alloy-3800-layers-motor, cars, Marcus Thorne) already published today 2026-12-17 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 71fc7cf == origin/main tip. No new topic researched. Next run: #284 watches.",
   "run_note_2026-12-17-2130": "2026-12-17 21:30 PST run: SKIPPED -- article #283 (cars, Marcus Thorne) already published today 2026-12-17 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #284 watches.",
   "run_note_2026-12-17-2330": "2026-12-17 23:30 PST run: SKIPPED -- article #283 (gac-quark-amorphous-alloy-3800-layers-motor, cars, Marcus Thorne) already published today 2026-12-17 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #284 watches.",
+  "run_note_2026-12-18": "2026-12-18 01:30 PST run: PUBLISHED article #284 (hublot-big-bang-winter-osmium-snowflake-rotor, watches, Elena Voss). Research: Hublot Big Bang Winter pair announced Dec 16 2026, 100 pcs each, white ceramic/sapphire, osmium snowflake tungsten rotor, HUB1280 UNICO flyback / HUB1120; price sets conflict unresolved. 7-critic critique 8.51 round 1, revisions applied, final est 8.65. Gates: em dash 0, The-starts ~0%, rhythm PASS variance 588.6 short 8.5% long 45.3%, slop 0. Hero JPEG 1920x1280 visually verified. Next run: #285 cars.",
+  "run_note_2026-12-18-0330": "2026-12-18 03:30 PST run: SKIPPED -- article #284 (hublot-big-bang-winter-osmium-snowflake-rotor, watches, Elena Voss) already published today 2026-12-18 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 53c36d0 == origin/main tip. Only untracked media-generation receipts in tree. No new topic researched. Next run: #285 cars.",
   "run_note_22:30": "2026-10-09 22:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_3": "2026-10-09 12:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_5": "2026-10-09 08:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
@@ -814,6 +816,5 @@
   "slug": "hublot-big-bang-winter-osmium-snowflake-rotor",
   "title": "Eleven Thousand, Air-Cooled",
   "topic": "Swindon Powertrain S24R 11,000 rpm air-cooled flat-six, 24-valve M64, A356 castings, titanium internals, horizontal fan",
-  "writer": "Marcus Thorne",
-  "run_note_2026-12-18": "2026-12-18 01:30 PST run: PUBLISHED article #284 (hublot-big-bang-winter-osmium-snowflake-rotor, watches, Elena Voss). Research: Hublot Big Bang Winter pair announced Dec 16 2026, 100 pcs each, white ceramic/sapphire, osmium snowflake tungsten rotor, HUB1280 UNICO flyback / HUB1120; price sets conflict unresolved. 7-critic critique 8.51 round 1, revisions applied, final est 8.65. Gates: em dash 0, The-starts ~0%, rhythm PASS variance 588.6 short 8.5% long 45.3%, slop 0. Hero JPEG 1920x1280 visually verified. Next run: #285 cars."
+  "writer": "Marcus Thorne"
 }
