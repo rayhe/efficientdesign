@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-20",
-  "last_updated": "2026-12-20 01:31 PST",
-  "last_worker_run": "2026-12-20 01:31 PST",
+  "last_updated": "2026-12-20 03:25 PST",
+  "last_worker_run": "2026-12-20 03:25 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-20",
@@ -837,5 +837,6 @@
   "title": "Two Balances, Geared Together",
   "topic": "Rudis Sylva RS27 Harmonious Oscillator, 39.4mm polished titanium, twin intermeshed toothed balances at unchanged diameter, fourth calibre with Dubois-Depraz, 66h reserve, four-second rate-reporting conflict",
   "writer": "Elena Voss",
-  "run_note_2026-12-20": "2026-12-20 01:30 PST run: PUBLISHED article #286 (rudis-sylva-rs27-harmonious-oscillator-twin-balance, watches, Elena Voss). Full pipeline: research (RS27 introduced Dec 17 2026, 8 pieces CHF 85,000 excl tax, 39.4x10.99mm polished titanium down from 44mm, 35.1x5.6mm hand-wound calibre with Dubois-Depraz, twin intermeshed toothed balances at unchanged diameter, single escapement, 66h reserve down from RS23 72h; Monochrome + Watchonista + Deployant release), draft 1,844 words, 7-critic panel 8.66 (TA 8.3 / ED 9.0 / Orig 8.8 / Voice 8.6 / RV 8.7 / Rhythm 8.4 / Struct 8.8), accuracy revisions applied, hero generated+validated (JPEG 1920x1280). Gates: em dash 0, The-starts 0.0%, rhythm PASS (variance 1300.6, short 14.3%, long 56.0%), slop 0. Committed 5d1ac2b, pushed origin main, deployed CF Pages cdf6883c. Live QA passed. Next run: #287 cars."
+  "run_note_2026-12-20": "2026-12-20 01:30 PST run: PUBLISHED article #286 (rudis-sylva-rs27-harmonious-oscillator-twin-balance, watches, Elena Voss). Full pipeline: research (RS27 introduced Dec 17 2026, 8 pieces CHF 85,000 excl tax, 39.4x10.99mm polished titanium down from 44mm, 35.1x5.6mm hand-wound calibre with Dubois-Depraz, twin intermeshed toothed balances at unchanged diameter, single escapement, 66h reserve down from RS23 72h; Monochrome + Watchonista + Deployant release), draft 1,844 words, 7-critic panel 8.66 (TA 8.3 / ED 9.0 / Orig 8.8 / Voice 8.6 / RV 8.7 / Rhythm 8.4 / Struct 8.8), accuracy revisions applied, hero generated+validated (JPEG 1920x1280). Gates: em dash 0, The-starts 0.0%, rhythm PASS (variance 1300.6, short 14.3%, long 56.0%), slop 0. Committed 5d1ac2b, pushed origin main, deployed CF Pages cdf6883c. Live QA passed. Next run: #287 cars.",
+  "run_note_2026-12-20-0330": "2026-12-20 03:30 PST run: SKIPPED -- article #286 (rudis-sylva-rs27-harmonious-oscillator-twin-balance, watches, Elena Voss) already published today 2026-12-20 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #287 cars."
 }
