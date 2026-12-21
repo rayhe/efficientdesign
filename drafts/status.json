@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-20",
-  "last_updated": "2026-12-20 21:30 PST",
-  "last_worker_run": "2026-12-20 21:30 PST",
+  "last_updated": "2026-12-20 23:30 PST",
+  "last_worker_run": "2026-12-20 23:30 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-20",
@@ -836,6 +836,8 @@
   "run_note_2026-12-20-1530": "2026-12-20 15:30 PST run: SKIPPED -- article #286 (rudis-sylva-rs27-harmonious-oscillator-twin-balance, watches, Elena Voss) already published today 2026-12-20 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #287 cars.",
   "run_note_2026-12-20-1730": "2026-12-20 17:30 PST run: SKIPPED -- article #286 (rudis-sylva-rs27-harmonious-oscillator-twin-balance, watches, Elena Voss) already published today 2026-12-20 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #287 cars.",
   "run_note_2026-12-20-1930": "2026-12-20 19:30 PST run: SKIPPED -- article #286 (watches, Elena Voss) already published today 2026-12-20 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #287 cars.",
+  "run_note_2026-12-20-2130": "2026-12-20 21:30 PST run: SKIPPED -- article #286 (rudis-sylva-rs27-harmonious-oscillator-twin-balance, watches, Elena Voss) already published today 2026-12-20 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #287 cars.",
+  "run_note_2026-12-20-2330": "2026-12-20 23:30 PST run: SKIPPED -- article #286 (rudis-sylva-rs27-harmonious-oscillator-twin-balance, watches, Elena Voss) already published today 2026-12-20 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #287 cars.",
   "run_note_22:30": "2026-10-09 22:30 PDT run: SKIPPED \u2014 article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_3": "2026-10-09 12:30 PDT run: SKIPPED \u2014 article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_5": "2026-10-09 08:30 PDT run: SKIPPED \u2014 article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
@@ -846,6 +848,5 @@
   "slug": "rudis-sylva-rs27-harmonious-oscillator-twin-balance",
   "title": "Two Balances, Geared Together",
   "topic": "Rudis Sylva RS27 Harmonious Oscillator, 39.4mm polished titanium, twin intermeshed toothed balances at unchanged diameter, fourth calibre with Dubois-Depraz, 66h reserve, four-second rate-reporting conflict",
-  "writer": "Elena Voss",
-  "run_note_2026-12-20-2130": "2026-12-20 21:30 PST run: SKIPPED -- article #286 (rudis-sylva-rs27-harmonious-oscillator-twin-balance, watches, Elena Voss) already published today 2026-12-20 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #287 cars."
+  "writer": "Elena Voss"
 }
