@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-22",
-  "last_updated": "2026-12-22 13:30 PST",
-  "last_worker_run": "2026-12-22 13:30 PST",
+  "last_updated": "2026-12-22 15:30 PST",
+  "last_worker_run": "2026-12-22 15:30 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-22",
@@ -867,5 +867,6 @@
   "topic": "Parmigiani Fleurier L'Ondine unique pocket watch, restored circa-1900 Vallée de Joux minute repeater + monopusher chronograph 41.05x8.43mm, single-piece gongs, tune-before-casing, 57mm white gold soundbox case",
   "writer": "Elena Voss",
   "run_note_2026-12-22-1130": "2026-12-22 11:30 PST run: SKIPPED -- article #288 (parmigiani-londine-restored-repeater-chronograph-soundbox, watches, Elena Voss) already published today 2026-12-22 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 0d0c396 == origin/main tip. No new topic researched. Next run: #289 cars.",
-  "run_note_2026-12-22-1330": "2026-12-22 13:30 PST run: SKIPPED -- article #288 (parmigiani-londine-restored-repeater-chronograph-soundbox, watches, Elena Voss) already published today 2026-12-22 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #289 cars."
+  "run_note_2026-12-22-1330": "2026-12-22 13:30 PST run: SKIPPED -- article #288 (parmigiani-londine-restored-repeater-chronograph-soundbox, watches, Elena Voss) already published today 2026-12-22 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #289 cars.",
+  "run_note_2026-12-22-1530": "2026-12-22 15:30 PST run: SKIPPED -- article #288 (parmigiani-londine-restored-repeater-chronograph-soundbox, watches, Elena Voss) already published today 2026-12-22 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 061e8de == origin/main tip. No new topic researched. Next run: #289 cars."
 }
