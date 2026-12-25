@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-24",
-  "last_updated": "2026-12-24 21:25 PST",
-  "last_worker_run": "2026-12-24 21:30 PST",
+  "last_updated": "2026-12-24 23:25 PST",
+  "last_worker_run": "2026-12-24 23:30 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-24",
@@ -895,5 +895,6 @@
   "topic": "Luminox Master Carbon SEAL XS.3881 first automatic chronograph, CARBONOX+ density audit, SW500 packaging, tritium decay vs 25-year claim, Japan launch Dec 26 2026",
   "writer": "Elena Voss",
   "run_note_2026-12-24-1930": "2026-12-24 19:30 PST run: SKIPPED -- article #290 (luminox-master-carbon-seal-3881-tritium-decay, watches) already published today 2026-12-24 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #291 cars.",
-  "run_note_2026-12-24-2130": "2026-12-24 21:30 PST run: SKIPPED -- article #290 (luminox-master-carbon-seal-3881-tritium-decay, watches, Elena Voss) already published today 2026-12-24 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false, deploy verified live per status (CF Pages 54455e06). No new topic researched. Next run: #291 cars."
+  "run_note_2026-12-24-2130": "2026-12-24 21:30 PST run: SKIPPED -- article #290 (luminox-master-carbon-seal-3881-tritium-decay, watches, Elena Voss) already published today 2026-12-24 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false, deploy verified live per status (CF Pages 54455e06). No new topic researched. Next run: #291 cars.",
+  "run_note_2026-12-24-2330": "2026-12-24 23:30 PST run: SKIPPED -- article #290 (watches, Elena Voss) already published today 2026-12-24 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, HEAD 6737f68 == origin/main tip. No new topic researched. Next run: #291 cars."
 }
