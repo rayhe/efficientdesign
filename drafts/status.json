@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "cars",
   "last_completed": "2026-12-25",
-  "last_updated": "2026-12-25 13:30 PST",
-  "last_worker_run": "2026-12-25 13:30 PST",
+  "last_updated": "2026-12-25 15:30 PST",
+  "last_worker_run": "2026-12-25 15:30 PST",
   "next_category": "watches",
   "phase": "SHIPPED",
   "published_date": "2026-12-25",
@@ -903,5 +903,6 @@
   "title": "Ever Is a Long Time",
   "topic": "Final retail production 2026 Cadillac CT5-V Blackwing charity auction Jan 30 2027, 'final manual ever' claim vs GM next-gen CT5 manual signals, LT4/Tremec recipe end, take-rate certification economics",
   "writer": "Marcus Thorne",
-  "run_note_2026-12-25-1330": "2026-12-25 13:30 PST run: SKIPPED, article #291 (cadillac-final-blackwing-manual-ever, cars, Marcus Thorne) already published today 2026-12-25 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false, commit 0fef166, critique 8.8. No new topic researched. Next run: #292 watches."
+  "run_note_2026-12-25-1330": "2026-12-25 13:30 PST run: SKIPPED, article #291 (cadillac-final-blackwing-manual-ever, cars, Marcus Thorne) already published today 2026-12-25 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false, commit 0fef166, critique 8.8. No new topic researched. Next run: #292 watches.",
+  "run_note_2026-12-25-1530": "2026-12-25 15:30 PST run: SKIPPED -- article #291 (cadillac-final-blackwing-manual-ever, cars, Marcus Thorne) already published today 2026-12-25 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #292 watches."
 }
