@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-28",
-  "last_updated": "2026-12-28 03:30 PST",
-  "last_worker_run": "2026-12-28 03:30 PST",
+  "last_updated": "2026-12-28 05:25 PST",
+  "last_worker_run": "2026-12-28 05:25 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-28",
@@ -922,6 +922,9 @@
   "run_note_2026-12-27-1930": "2026-12-27 19:30 PST run: SKIPPED -- article #293 (manthey-gt3-rs-silverstone-downforce-square-law, cars, Marcus Thorne) already published today 2026-12-27 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD ea06f92 == origin/main tip. No new topic researched. Next run: #294 watches.",
   "run_note_2026-12-27-2130": "2026-12-27 21:30 PST run: SKIPPED -- article #293 (cars, Marcus Thorne) already published today 2026-12-27 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #294 watches.",
   "run_note_2026-12-27-2330": "2026-12-27 23:30 PST run: SKIPPED -- article #293 (cars, Marcus Thorne) already published today 2026-12-27 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #294 watches.",
+  "run_note_2026-12-28": "2026-12-28 01:30 PST run: PUBLISHED article #294 (haute-rive-honoris-monaco-1000-hour-single-barrel, watches, Elena Voss). Full pipeline: research (Honoris Monaco Dec 22 2026, Art in Time, 8 pieces, HR01 1000h single barrel 3m+ spring, differential bezel winding; Lange 31/MP-05/Rebellion/Twin Beat comparisons; 6+ sources), draft, 7-critic critique 8.81, hero generated+validated visually (JPEG 1920x1280). Gates: em dash 0, The-starts 0.0%, rhythm PASS (variance 2263, short 14.1%, long 51.3%), slop 0. Committed b662b31, pushed origin main, deployed CF Pages e5776892, live QA passed. Next run: #295 cars.",
+  "run_note_2026-12-28-0330": "2026-12-28 03:30 PST run: SKIPPED -- article #294 already published today 2026-12-28 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #295 cars.",
+  "run_note_2026-12-28-0525": "2026-12-28 05:25 PST run: SKIPPED -- article #294 (haute-rive-honoris-monaco-1000-hour, watches, Elena Voss) already published today 2026-12-28 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 5f1b6ad == origin/main tip. No new topic researched. Next run: #295 cars.",
   "run_note_22:30": "2026-10-09 22:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_3": "2026-10-09 12:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_5": "2026-10-09 08:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
@@ -932,7 +935,5 @@
   "slug": "haute-rive-honoris-monaco-1000-hour-single-barrel",
   "title": "One Barrel, Forty-One Days",
   "topic": "Haute-Rive Honoris Monaco announced Dec 22 2026 with Art in Time, 8 made-to-order pieces, burgundy grand feu enamel, calibre HR01 single barrel 3m+ mainspring 1000h reserve, differential bezel winding, flying tourbillon; packing efficiency vs Lange 31/Hublot MP-05, unpublished torque curve",
-  "writer": "Elena Voss",
-  "run_note_2026-12-28": "2026-12-28 01:30 PST run: PUBLISHED article #294 (haute-rive-honoris-monaco-1000-hour-single-barrel, watches, Elena Voss). Full pipeline: research (Honoris Monaco Dec 22 2026, Art in Time, 8 pieces, HR01 1000h single barrel 3m+ spring, differential bezel winding; Lange 31/MP-05/Rebellion/Twin Beat comparisons; 6+ sources), draft, 7-critic critique 8.81, hero generated+validated visually (JPEG 1920x1280). Gates: em dash 0, The-starts 0.0%, rhythm PASS (variance 2263, short 14.1%, long 51.3%), slop 0. Committed b662b31, pushed origin main, deployed CF Pages e5776892, live QA passed. Next run: #295 cars.",
-  "run_note_2026-12-28-0330": "2026-12-28 03:30 PST run: SKIPPED -- article #294 already published today 2026-12-28 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #295 cars."
+  "writer": "Elena Voss"
 }
