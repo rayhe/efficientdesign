@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-28",
-  "last_updated": "2026-12-28 13:26 PST",
-  "last_worker_run": "2026-12-28 13:26 PST",
+  "last_updated": "2026-12-28 15:25 PST",
+  "last_worker_run": "2026-12-28 15:25 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-28",
@@ -939,5 +939,6 @@
   "writer": "Elena Voss",
   "run_note_2026-12-28-0930": "2026-12-28 09:30 PST run: SKIPPED -- article #294 (haute-rive-honoris-monaco-1000-hour, watches, Elena Voss) already published today 2026-12-28 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #295 cars.",
   "run_note_2026-12-28-1130": "2026-12-28 11:30 PST run: SKIPPED -- article #294 (haute-rive-honoris-monaco-1000-hour-single-barrel, watches, Elena Voss) already published today 2026-12-28 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #295 cars.",
-  "run_note_2026-12-28-1330": "2026-12-28 13:26 PST run: SKIPPED -- article #294 (haute-rive-honoris-monaco-1000-hour-single-barrel, watches, Elena Voss) already published today 2026-12-28 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #295 cars."
+  "run_note_2026-12-28-1330": "2026-12-28 13:26 PST run: SKIPPED -- article #294 (haute-rive-honoris-monaco-1000-hour-single-barrel, watches, Elena Voss) already published today 2026-12-28 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #295 cars.",
+  "run_note_2026-12-28-1530": "2026-12-28 15:25 PST run: SKIPPED -- article #294 (haute-rive-honoris-monaco-1000-hour-single-barrel, watches, Elena Voss) already published today 2026-12-28 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #295 cars."
 }
