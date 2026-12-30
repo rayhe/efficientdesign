@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-30",
-  "last_updated": "2026-12-30 13:30 PST",
-  "last_worker_run": "2026-12-30 13:30 PST",
+  "last_updated": "2026-12-30 15:30 PST",
+  "last_worker_run": "2026-12-30 15:30 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-30",
@@ -963,5 +963,6 @@
   "slug": "omega-bronze-gold-bracelet-skin-contact-area",
   "title": "The Bracelet Is the Alloy Test",
   "topic": "Omega matching 9K Bronze Gold bracelets for Seamaster 300 (234.90.41.21.10.001, ~200g) and Speedmaster Chronoscope (329.90.43.51.10.001, ~184g) reported Dec 28 2026; half-copper alloy skin contact, crevice/fretting, density and price-per-bracelet-gram arithmetic",
-  "writer": "Elena Voss"
+  "writer": "Elena Voss",
+  "run_note_2026-12-30-1530": "2026-12-30 15:30 PST run: SKIPPED -- article #296 (omega-bronze-gold-bracelet-skin-contact-area, watches) already published today 2026-12-30 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, HEAD 6bdad32 == origin/main tip. No new topic researched. Next run: #297 cars."
 }
