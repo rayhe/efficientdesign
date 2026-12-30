@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "cars",
   "last_completed": "2026-12-29",
-  "last_updated": "2026-12-29 21:30 PST",
-  "last_worker_run": "2026-12-29 21:30 PST",
+  "last_updated": "2026-12-29 23:30 PST",
+  "last_worker_run": "2026-12-29 23:30 PST",
   "next_category": "watches",
   "phase": "SHIPPED",
   "published_date": "2026-12-29",
@@ -941,6 +941,11 @@
   "run_note_2026-12-29-0930": "2026-12-29 09:30 PST run: SKIPPED -- article #295 (cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false; HEAD 062ef69 == origin/main tip. No new topic researched. Next run: #296 watches.",
   "run_note_2026-12-29-1130": "2026-12-29 11:30 PST run: SKIPPED -- article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 80a97c3. No new topic researched. Next run: #296 watches.",
   "run_note_2026-12-29-1330": "2026-12-29 13:30 PST run: SKIPPED -- article #295 (cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false, deploy verified live earlier today. No new topic researched. Next run: #296 watches.",
+  "run_note_2026-12-29-1730": "2026-12-29 17:30 PST run: SKIPPED -- article #295 already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #296 watches.",
+  "run_note_2026-12-29-1930": "2026-12-29 19:30 PST run: SKIPPED -- article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 037227f == origin/main tip. No new topic researched. Next run: #296 watches.",
+  "run_note_2026-12-29-2130": "2026-12-29 21:30 PST run: SKIPPED -- article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 485c251 == origin/main tip. No new topic researched. Next run: #296 watches.",
+  "run_note_2026-12-29-2330": "2026-12-29 23:30 PST run: SKIPPED -- article #295 (cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 52181bd (21:30 skip commit). No new topic researched. Next run: #296 watches.",
+  "run_note_2026-12-29_1530": "2026-12-29 15:30 PST run: SKIPPED - article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #296 watches.",
   "run_note_22:30": "2026-10-09 22:30 PDT run: SKIPPED \u2014 article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_3": "2026-10-09 12:30 PDT run: SKIPPED \u2014 article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_5": "2026-10-09 08:30 PDT run: SKIPPED \u2014 article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
@@ -951,9 +956,5 @@
   "slug": "porsche-911-2027-turbo-touring-930-gt3-rs-9a3top",
   "title": "Subtract, Simulate, Boost",
   "topic": "Reported 2027 Porsche 911 trio: rear-drive Turbo Touring, 1974-unit 930 revival with PDK M/T simulated manual, turbocharged GT3 RS 9A3TOP 641hp at 8500rpm; BMEP and torque-curve arithmetic, Porsche unconfirmed",
-  "writer": "Marcus Thorne",
-  "run_note_2026-12-29_1530": "2026-12-29 15:30 PST run: SKIPPED - article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #296 watches.",
-  "run_note_2026-12-29-1730": "2026-12-29 17:30 PST run: SKIPPED -- article #295 already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #296 watches.",
-  "run_note_2026-12-29-1930": "2026-12-29 19:30 PST run: SKIPPED -- article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 037227f == origin/main tip. No new topic researched. Next run: #296 watches.",
-  "run_note_2026-12-29-2130": "2026-12-29 21:30 PST run: SKIPPED -- article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 485c251 == origin/main tip. No new topic researched. Next run: #296 watches."
+  "writer": "Marcus Thorne"
 }
