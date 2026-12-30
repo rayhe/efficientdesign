@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "cars",
   "last_completed": "2026-12-29",
-  "last_updated": "2026-12-29 19:30 PST",
-  "last_worker_run": "2026-12-29 19:30 PST",
+  "last_updated": "2026-12-29 21:30 PST",
+  "last_worker_run": "2026-12-29 21:30 PST",
   "next_category": "watches",
   "phase": "SHIPPED",
   "published_date": "2026-12-29",
@@ -954,5 +954,6 @@
   "writer": "Marcus Thorne",
   "run_note_2026-12-29_1530": "2026-12-29 15:30 PST run: SKIPPED - article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #296 watches.",
   "run_note_2026-12-29-1730": "2026-12-29 17:30 PST run: SKIPPED -- article #295 already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #296 watches.",
-  "run_note_2026-12-29-1930": "2026-12-29 19:30 PST run: SKIPPED -- article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 037227f == origin/main tip. No new topic researched. Next run: #296 watches."
+  "run_note_2026-12-29-1930": "2026-12-29 19:30 PST run: SKIPPED -- article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 037227f == origin/main tip. No new topic researched. Next run: #296 watches.",
+  "run_note_2026-12-29-2130": "2026-12-29 21:30 PST run: SKIPPED -- article #295 (porsche-911-2027-turbo-touring-930-gt3-rs-9a3top, cars, Marcus Thorne) already published today 2026-12-29 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD 485c251 == origin/main tip. No new topic researched. Next run: #296 watches."
 }
