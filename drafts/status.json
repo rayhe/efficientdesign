@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "watches",
   "last_completed": "2026-12-30",
-  "last_updated": "2026-12-30 09:30 PST",
-  "last_worker_run": "2026-12-30 09:30 PST",
+  "last_updated": "2026-12-30 11:30 PST",
+  "last_worker_run": "2026-12-30 11:30 PST",
   "next_category": "cars",
   "phase": "SHIPPED",
   "published_date": "2026-12-30",
@@ -949,6 +949,9 @@
   "run_note_2026-12-30": "2026-12-30 01:30 PST run: PUBLISHED article #296 (omega-bronze-gold-bracelet-skin-contact-area, watches, Elena Voss). Research Fratello/HICONSUMPTION Dec 28 2026, Omega strap product sheets, Hodinkee 2021 alloy recipe. Critique panels 7.8 -> 8.1 -> 8.6 PASS after two revision rounds. Gates: em dash 0 body, The-starts ~0.9%, rhythm PASS variance 667 short 13.3% long 58.9%, slop 0. Hero JPEG 1920x1280 validated. Next run: #297 cars.",
   "run_note_2026-12-30-0330": "2026-12-30 03:30 PST run: SKIPPED -- article #296 (omega-bronze-gold-bracelet-skin-contact-area, watches, Elena Voss) already published today 2026-12-30 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD ddf49ac == origin/main tip. No new topic researched. Next run: #297 cars.",
   "run_note_2026-12-30-0530": "2026-12-30 05:30 PST run: SKIPPED -- article #296 (omega-bronze-gold-bracelet-skin-contact-area, watches, Elena Voss) already published today 2026-12-30 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false; HEAD e1dc2e6 == origin/main tip. No new topic researched. Next run: #297 cars.",
+  "run_note_2026-12-30-0730": "2026-12-30 07:30 PST run: SKIPPED -- article #296 (watches, Elena Voss) already published today 2026-12-30 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #297 cars.",
+  "run_note_2026-12-30-0930": "2026-12-30 09:30 PST run: SKIPPED -- article #296 (watches, Elena Voss) already published today 2026-12-30 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #297 cars.",
+  "run_note_2026-12-30-1130": "2026-12-30 11:30 PST run: SKIPPED -- article #296 (watches, Elena Voss) already published today 2026-12-30 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #297 cars.",
   "run_note_22:30": "2026-10-09 22:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_3": "2026-10-09 12:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
   "run_note_5": "2026-10-09 08:30 PDT run: SKIPPED — article #214 (accutron-resonator-era-262khz, watches) already published today 2026-10-09 (1 article/day max). No new topic researched. Next run: #215 cars.",
@@ -959,7 +962,5 @@
   "slug": "omega-bronze-gold-bracelet-skin-contact-area",
   "title": "The Bracelet Is the Alloy Test",
   "topic": "Omega matching 9K Bronze Gold bracelets for Seamaster 300 (234.90.41.21.10.001, ~200g) and Speedmaster Chronoscope (329.90.43.51.10.001, ~184g) reported Dec 28 2026; half-copper alloy skin contact, crevice/fretting, density and price-per-bracelet-gram arithmetic",
-  "writer": "Elena Voss",
-  "run_note_2026-12-30-0730": "2026-12-30 07:30 PST run: SKIPPED -- article #296 (watches, Elena Voss) already published today 2026-12-30 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #297 cars.",
-  "run_note_2026-12-30-0930": "2026-12-30 09:30 PST run: SKIPPED -- article #296 (watches, Elena Voss) already published today 2026-12-30 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #297 cars."
+  "writer": "Elena Voss"
 }
