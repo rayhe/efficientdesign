@@ -10,8 +10,8 @@
   "hero_pending": false,
   "last_category": "cars",
   "last_completed": "2026-12-31",
-  "last_updated": "2026-12-31 17:30 PST",
-  "last_worker_run": "2026-12-31 17:30 PST",
+  "last_updated": "2026-12-31 19:30 PST",
+  "last_worker_run": "2026-12-31 19:30 PST",
   "run_note_2026-12-31-1530": "2026-12-31 15:30 PST run: SKIPPED -- article #297 (cars) already published today 2026-12-31 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #298 watches.",
   "next_category": "watches",
   "phase": "SHIPPED",
@@ -977,5 +977,6 @@
   "title": "856 Horsepower, 49 Seconds",
   "topic": "Holder Dec 25 2026 not done with C8; hypothetical Z06X arithmetic 670+186=856 hp, +244-280 lb, 1.9 kWh battery 49s ideal full output, Roma validation cost",
   "writer": "Marcus Thorne",
-  "run_note_2026-12-31-1730": "2026-12-31 17:30 PST run: SKIPPED -- article #297 (cars) already published today 2026-12-31 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #298 watches."
+  "run_note_2026-12-31-1730": "2026-12-31 17:30 PST run: SKIPPED -- article #297 (cars) already published today 2026-12-31 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #298 watches.",
+  "run_note_2026-12-31-1930": "2026-12-31 19:30 PST run: SKIPPED -- article #297 (cars) already published today 2026-12-31 (1 article/day max). State verified: phase SHIPPED, push_pending false, deploy_pending false, hero_pending false. No new topic researched. Next run: #298 watches."
 }
